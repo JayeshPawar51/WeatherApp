@@ -1,6 +1,6 @@
 // tests/ui/suggestion-selection.spec.ts
 // Playwright test: types into search, clicks suggestion, asserts frontend called /activity-ranking with expected lat/lon.
-// Comment: Adjust selectors to match your app.
+
 
 import { test, expect } from '@playwright/test';
 
